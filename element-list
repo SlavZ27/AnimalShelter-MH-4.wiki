@@ -1,0 +1,12 @@
+pro.sky.animalshelter4
+pro.sky.animalshelter4.configuration
+pro.sky.animalshelter4.controller
+pro.sky.animalshelter4.entity
+pro.sky.animalshelter4.entity.animal
+pro.sky.animalshelter4.entityDto
+pro.sky.animalshelter4.exception
+pro.sky.animalshelter4.info
+pro.sky.animalshelter4.listener
+pro.sky.animalshelter4.model
+pro.sky.animalshelter4.repository
+pro.sky.animalshelter4.service
