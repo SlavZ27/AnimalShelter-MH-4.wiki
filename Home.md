@@ -1,3 +1,6 @@
+
+![Animal shelter](https://user-images.githubusercontent.com/111591107/212447275-cf1fc5d8-1a3b-4615-a8bc-8314d9d732b5.png)
+
 1.1 The main description.
 This project implements the use of bot telegrams for the needs of the Shelter. The fundamental idea is that due to the fact that the Telegram service itself is widespread everywhere.
 This allows any user to conveniently and quickly find out information about the animal shelter and how to take a pet. Also, be able to quickly and easily contact a volunteer working at the shelter and qualitatively monitor the conditions in which the animals that the users have taken live.
