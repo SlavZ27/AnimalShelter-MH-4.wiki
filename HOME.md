@@ -25,15 +25,15 @@ This project at the moment of development, the project
 contains these classes in working order.
 
 1. service 
-   1. [CallRequestService](./documentation/CallRequestService.md)
-   2. [ChatService](./documentation/ChatService.md)
-   3. [CommandService](./documentation/CommandService.md)
-   4. [DtoMapperService](./documentation/DtoMapperService.md)
-   5. [TelegramBotContentSaver](./documentation/TelegramBotContentSaver.md)
-   6. [TelegramBotSenderService](./documentation/TelegramBotSenderService.md)
-   7. [TelegramBotUpdatesService](./documentation/TelegramBotUpdatesService.md)
-   8. [TelegramMapperService](./documentation/TelegramMapperService.md)
-   9. [UserService](./documentation/UserService.md)
+   1. [CallRequestService](https://github.com/SlavZ27/AnimalShelter-MH-4/wiki/CallRequestService)
+   2. [ChatService](https://github.com/SlavZ27/AnimalShelter-MH-4/wiki/ChatService)
+   3. [CommandService](https://github.com/SlavZ27/AnimalShelter-MH-4/wiki/CommandService)
+   4. [DtoMapperService](https://github.com/SlavZ27/AnimalShelter-MH-4/wiki/DtoMapperService)
+   5. [TelegramBotContentSaver](https://github.com/SlavZ27/AnimalShelter-MH-4/wiki/TelegramBotContentSaver)
+   6. [TelegramBotSenderService](https://github.com/SlavZ27/AnimalShelter-MH-4/wiki/TelegramBotSenderService)
+   7. [TelegramBotUpdatesService](https://github.com/SlavZ27/AnimalShelter-MH-4/wiki/TelegramBotUpdatesService)
+   8. [TelegramMapperService](https://github.com/SlavZ27/AnimalShelter-MH-4/wiki/TelegramMapperService)
+   9. [UserService](https://github.com/SlavZ27/AnimalShelter-MH-4/wiki/UserService)
 2. repository
    1. CallRequestRepository
    2. ChatRepository
@@ -41,7 +41,7 @@ contains these classes in working order.
    4. UnfinishedRequestRepository
    5. UserRepository
 3. listener
-   1. [TelegramBotUpdatesListener](./documentation/Listener.md)
+   1. [TelegramBotUpdatesListener](https://github.com/SlavZ27/AnimalShelter-MH-4/wiki/Listener)
 4. model
    1. Command 
 5. info
@@ -66,7 +66,7 @@ contains these classes in working order.
    2. ChatController
    3. UserController
 10. configuration
-    1. [TelegramBotConfiguration](./documentation/Configuration.md) 
+    1. [TelegramBotConfiguration](https://github.com/SlavZ27/AnimalShelter-MH-4/wiki/Configuration) 
 11. AnimalShelter4Application
     
 
